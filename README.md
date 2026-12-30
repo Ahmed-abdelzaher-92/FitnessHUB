@@ -1,8 +1,10 @@
 # FitnessHUB — No Pain No Gain
 
-A one-page website for a gym, built with plain HTML, CSS and JavaScript. No framework and no build step.
+**Status:** Completed — a finished front-end piece, not under active development.
 
 ## Overview
+
+A one-page website for a gym, built with plain HTML, CSS and JavaScript. No framework and no build step.
 
 The page covers the whole club: the trainers, the classes, the membership plans, what members say and a gallery, plus a sign-in panel for existing members.
 
